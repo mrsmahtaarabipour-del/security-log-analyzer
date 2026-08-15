@@ -1,0 +1,13 @@
+====SECURITY REPORT==== 
+
+ Failed Login Attempts : 
+
+Suspicious IPs : 1
+Total Failed Attempts : 4
+192.168.1.25 -> 3 attempts 
+Severity : HIGH
+Last attempts : 2026-08-09  10:19:15
+192.168.1.50 -> 1 attempts 
+Severity : LOW
+Last attempts : 2026-08-09  10:18:01
+Status : WARNING 
